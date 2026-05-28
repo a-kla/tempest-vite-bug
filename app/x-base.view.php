@@ -1,0 +1,23 @@
+<?php /** @ var string|null $title The webpage's title */ ?>
+<!doctype html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link
+        rel="stylesheet"
+        href="css/pico.jade.min.css">
+    <x-vite-tags />
+
+    <title>{{$title}}</title>
+    <meta name="robots" content="noindex,nofollow">
+    <x-slot name="head" />
+</head>
+
+<body>
+    <x-slot />
+</body>
+
+</html>

@@ -2,6 +2,7 @@
     "name": "tempest/app",
     "type": "project",
     "require": {
+        "php": "8.4",
         "tempest/framework": "^2.0"
     },
     "require-dev": {
