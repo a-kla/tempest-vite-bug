@@ -1,0 +1,11 @@
+{
+  "app/main.entrypoint.css": {
+    "file": "assets/main-skNG96U_.css",
+    "name": "main.entrypoint",
+    "names": [
+      "main.css"
+    ],
+    "src": "app/main.entrypoint.css",
+    "isEntry": true
+  }
+}
